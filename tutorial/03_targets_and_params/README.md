@@ -191,7 +191,7 @@ Parameter accessors are also available inside cog `config` blocks and the `globa
 
 ```ruby
 config do
-  chat { model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-5") }
+  chat { model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-6.2-sol") }
   global { abort_on_failure! if arg?(:strict) }
 end
 ```

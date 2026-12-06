@@ -9,7 +9,7 @@ config do
   chat do
     # e.g., pick a cheaper model when the workflow is invoked with the `fast` flag:
     #   roast execute examples/targets_and_params.rb -- fast
-    model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-5")
+    model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-6.2-sol")
   end
 
   # `global` config applies to every cog; the same param accessors work here too.
