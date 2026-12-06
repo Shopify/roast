@@ -18,7 +18,7 @@ config do
   end
   chat do
     provider :openai
-    model "gpt-5"
+    model "gpt-6.2-sol"
     quiet!
   end
 end

@@ -68,7 +68,7 @@ config do
 
   # Override for a specific named cog
   chat(:complex_task) do
-    model "gpt-5"
+    model "gpt-6.2-sol"
     # any options you don't set here (we're not specifying 'provider' again, for instance) will be inherited from
     # the global config, or will use Roast's default values.
   end
@@ -78,7 +78,7 @@ execute do
   # Uses global config (gpt-4o-mini)
   chat(:simple_task) { "Categorize this: #{data}" }
 
-  # Uses the specific override (gpt-5)
+  # Uses the specific override (gpt-6.2-sol)
   chat(:complex_task) { "Perform deep analysis of this data: #{data}" }
 end
 ```
@@ -121,7 +121,7 @@ invoked:
 config do
   chat do
     # Pick a cheaper model when invoked with the `fast` flag: `-- fast`
-    model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-5")
+    model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-6.2-sol")
   end
 
   global do

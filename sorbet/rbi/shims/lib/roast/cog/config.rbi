@@ -89,7 +89,7 @@ module Roast
       # config do
       #   chat do
       #     # Pick a cheaper model when invoked with the `fast` flag
-      #     model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-5")
+      #     model(arg?(:fast) ? "gpt-5.4-nano" : "gpt-6.2-sol")
       #   end
       # end
       # ```
@@ -146,7 +146,7 @@ module Roast
       # config do
       #   chat do
       #     # Use a provided model override, or fall back to a default
-      #     model(kwarg(:model) || "gpt-5")
+      #     model(kwarg(:model) || "gpt-6.2-sol")
       #   end
       # end
       # ```
@@ -233,7 +233,7 @@ module Roast
       # ```ruby
       # config do
       #   chat do
-      #     model(kwargs[:model] || "gpt-5")
+      #     model(kwargs[:model] || "gpt-6.2-sol")
       #     temperature(kwargs[:temperature]&.to_f || 0.3)
       #   end
       # end

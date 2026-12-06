@@ -16,7 +16,7 @@ config do
 
   # Override for a specific cog - use more capable model
   chat(:analyze_trends) do
-    model "gpt-5"
+    model "gpt-6.2-sol"
   end
 
   # Override for a specific cog - hide response
@@ -37,7 +37,7 @@ execute do
     PROMPT
   end
 
-  # This cog uses the specific override configured above (gpt-5)
+  # This cog uses the specific override configured above (gpt-6.2-sol)
   chat(:analyze_trends) do
     <<~PROMPT
       Analyze these metrics and identify the most important trends:
